@@ -1,0 +1,46 @@
+# API and user interface
+fastapi
+uvicorn[standard]
+streamlit
+python-multipart
+requests
+
+# Document and image processing
+pymupdf
+pillow
+opencv-python-headless
+
+# Embeddings, multimodal models and reranking
+torch
+transformers
+sentence-transformers
+
+# Vector database
+qdrant-client
+
+# LLM routing / providers
+litellm
+
+# Audio transcription
+faster-whisper
+
+# Data validation and configuration
+pydantic
+pydantic-settings
+python-dotenv
+numpy
+pandas
+
+# Relational database (Phase 3 Step 1)
+sqlalchemy>=2.0
+alembic
+psycopg[binary]
+
+# Authentication (Phase 3 Step 2)
+PyJWT
+argon2-cffi
+email-validator
+
+# Testing and evaluation
+pytest
+httpx

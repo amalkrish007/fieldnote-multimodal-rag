@@ -1,0 +1,31 @@
+{
+  "question_count": 55,
+  "answerable_count": 53,
+  "unanswerable_count": 2,
+  "retrieval": {
+    "hit_rate": 0.8867924528301887,
+    "recall_at_1": 0.6415094339622641,
+    "recall_at_3": 0.8490566037735849,
+    "recall_at_5": 0.8867924528301887,
+    "precision_at_5": 0.21132075471698114,
+    "mrr": 0.7515723270440252
+  },
+  "answer": {
+    "correctness": 0.13573271632153808,
+    "faithfulness": 0.7590845830974648,
+    "citation_accuracy": 0.8301886792452832,
+    "insufficient_evidence_accuracy": 0.9636363636363636
+  },
+  "latency_ms": {
+    "average": 72.07272727272728,
+    "median": 70.0,
+    "p50": 70.0,
+    "p95": 86.6,
+    "total_evaluation_ms": 26397
+  },
+  "cost": {
+    "total_estimated_cost_usd": 0.0,
+    "total_input_tokens": null,
+    "total_output_tokens": null
+  }
+}

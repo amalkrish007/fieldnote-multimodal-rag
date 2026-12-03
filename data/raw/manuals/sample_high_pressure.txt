@@ -1,0 +1,8 @@
+HVAC High Pressure Trip Guide
+
+Unit 7 may trip on high pressure when the condenser coil is blocked by debris.
+Technicians should inspect airflow across the outdoor coil and verify the condenser fan motor operation.
+If the fan is not running, replace the motor and clear the coil fins before resetting the pressure switch.
+
+Additional causes include overcharge of refrigerant and restricted liquid line filters.
+Always recover refrigerant safely and follow manufacturer lockout or tagout procedures.

@@ -1,0 +1,28 @@
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Keep an example configuration file in Git
+!.env.example
+
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Test and tool caches
+.pytest_cache/
+
+# Runtime data
+data/uploads/
+data/processed/
+data/qdrant/
+data/evaluation/_page_extract.json
+data/evaluation/results/
+data/fieldnote.db
+*.db
+*.tmp
+

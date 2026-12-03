@@ -1,0 +1,89 @@
+{
+  "baseline_run_dir": "D:\\2026_myProjects\\fieldnote\\data\\evaluation\\results\\20261202T164054Z_phase2_baseline",
+  "saved_at": "2026-12-02T16:40:54.999409+00:00",
+  "summary": {
+    "question_count": 55,
+    "answerable_count": 53,
+    "unanswerable_count": 2,
+    "retrieval": {
+      "hit_rate": 0.8867924528301887,
+      "recall_at_1": 0.6415094339622641,
+      "recall_at_3": 0.8490566037735849,
+      "recall_at_5": 0.8867924528301887,
+      "precision_at_5": 0.21132075471698114,
+      "mrr": 0.7515723270440252
+    },
+    "answer": {
+      "correctness": 0.13573271632153808,
+      "faithfulness": 0.7590845830974648,
+      "citation_accuracy": 0.8301886792452832,
+      "insufficient_evidence_accuracy": 0.9636363636363636
+    },
+    "latency_ms": {
+      "average": 72.07272727272728,
+      "median": 70.0,
+      "p50": 70.0,
+      "p95": 86.6,
+      "total_evaluation_ms": 26397
+    },
+    "cost": {
+      "total_estimated_cost_usd": 0.0,
+      "total_input_tokens": null,
+      "total_output_tokens": null
+    }
+  },
+  "config": {
+    "timestamp_utc": "2026-12-02T16:40:54.954794+00:00",
+    "dataset_path": "D:\\2026_myProjects\\fieldnote\\data\\evaluation\\questions.jsonl",
+    "dataset_version": "eval-v1",
+    "question_count": 55,
+    "corpus_version": "v1",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "chunk_size_tokens": 500,
+    "chunk_overlap_tokens": 50,
+    "top_k": 5,
+    "min_retrieval_score": 0.15,
+    "llm_model": "gpt-4o-mini",
+    "llm_provider": "openai",
+    "prompt_version": "grounded-v1",
+    "qdrant_mode": "memory",
+    "use_llm_judge": false,
+    "judge_model": null,
+    "ingest_meta": {
+      "status": "ok",
+      "documents_processed": 2,
+      "chunks_upserted": 125,
+      "documents": [
+        {
+          "document_id": "doc:6a03ff72f220684b",
+          "filename": "daikin_service_manual.pdf",
+          "source_type": "manual",
+          "path": "D:\\2026_myProjects\\fieldnote\\data\\raw\\manuals\\daikin_service_manual.pdf",
+          "page_count": 88,
+          "chunk_count": 124,
+          "content_hash": "a334527fc2c285fd4d836ab4f81515d98a3c709dc0bfe51754317a9c562c662d",
+          "ingested_at": "2026-12-02T16:40:50.823001Z",
+          "status": "ingested",
+          "metadata": {
+            "archived_path": "D:\\2026_myProjects\\fieldnote\\data\\processed\\documents\\daikin_service_manual.pdf"
+          }
+        },
+        {
+          "document_id": "doc:078433a9934bd0b4",
+          "filename": "sample_high_pressure.txt",
+          "source_type": "document",
+          "path": "D:\\2026_myProjects\\fieldnote\\data\\raw\\manuals\\sample_high_pressure.txt",
+          "page_count": 1,
+          "chunk_count": 1,
+          "content_hash": "eefbfc53ad227293880fac2bebf9d3d5996f6179682e5d9d93f6608bdfb1a5f8",
+          "ingested_at": "2026-12-02T16:40:50.883499Z",
+          "status": "ingested",
+          "metadata": {
+            "archived_path": "D:\\2026_myProjects\\fieldnote\\data\\processed\\documents\\sample_high_pressure.txt"
+          }
+        }
+      ],
+      "latency_ms": 22326
+    }
+  }
+}
